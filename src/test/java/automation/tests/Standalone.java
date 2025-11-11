@@ -18,7 +18,7 @@ public class Standalone {
 
 	public static void main(String[] args) {
 		// TODO Auto-generated method stub
-		
+		//new comments are added.
 		String productName="ADIDAS ORIGINAL";
 		
 		WebDriverManager.chromedriver().setup();
